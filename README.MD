@@ -1,0 +1,1 @@
+I am starting my new learning journey and going to document it first i am starting with python revicisng all the topics and making my logical thinking strong.
