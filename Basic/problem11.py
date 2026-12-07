@@ -6,7 +6,6 @@ returns a new list with only unique elements.
 data = [1, 2, 2, 3, 4, 4, 4, 5]
 unique = [ ]
 for d in data:
-    unique.append(d)
-    if d in unique:
-        pass
+    if d not in unique:
+        unique.append(d)
 print(unique)
