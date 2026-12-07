@@ -1,0 +1,7 @@
+# Exercise 26. Merging Two Dictionaries
+# Practice Problem: Write a program that takes two separate dictionaries and merges them into one single dictionary.
+dict1 = {"name": "Alice", "age": 25}
+dict2 = {"city": "New York", "job": "Engineer"}
+dict3 = dict1 | dict2
+print(dict3)
+# the union operator | to merge two dictionaries effortlessly.
