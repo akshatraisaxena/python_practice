@@ -11,3 +11,4 @@ for i in words:
         output[i] = 1
 print(output)
 
+# Incrementing Values: By using the word as a key and the count as a value, we create a high-speed lookup table of the paragraph’s content.
